@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tpmod4\\TP_MODUL4_103022400091\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D653662B-CC64-45A2-98D7-C39FE71000AA}|TP_MODUL4_103022400091\\TP_MODUL4_103022400091.csproj|d:\\tpmod4\\tp_modul4_103022400091\\tp_modul4_103022400091\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D653662B-CC64-45A2-98D7-C39FE71000AA}|TP_MODUL4_103022400091\\TP_MODUL4_103022400091.csproj|solutionrelative:tp_modul4_103022400091\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\tpmod4\\TP_MODUL4_103022400091\\TP_MODUL4_103022400091\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL4_103022400091\\Program.cs",
+              "ToolTip": "D:\\tpmod4\\TP_MODUL4_103022400091\\TP_MODUL4_103022400091\\Program.cs",
+              "RelativeToolTip": "TP_MODUL4_103022400091\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:11:29.774Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
